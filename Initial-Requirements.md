@@ -1,10 +1,9 @@
 # Initial Requirements
 
-## A scrapper (dip detector)
+## A scraper (dip detector)
 ### Candle store
 * store 60min candles with volume 
-* add new candles as soon as they are available
-
+* pop oldest candle in queue and push the new candle to maintain 60 items
 
 Notes:
 * candles are retrieved via websockets
